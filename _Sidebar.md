@@ -1,6 +1,6 @@
 ## WIKI
-* [HOME]
+* [HOME](https://github.com/mhchavez/SMCA-notebook1/wiki)
 ## NOTEBOOK 1
-* [Cluster Navigation and Secure copy]()
+* [Cluster Navigation and Secure copy](https://github.com/mhchavez/SMCA-notebook1/blob/master/_posts/2019-09-21-Starting-up.md)
 * [Understanding the data]()
 * [MOTHUR SOP] ()
