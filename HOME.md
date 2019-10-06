@@ -1,3 +1,4 @@
 # Welcome to the Sequenced Base Microbial system Analysis - NOTEBOOK
 
-The cont
+This is my BIOINFORMATIC NOTEBOOK project for MCB5896-012 Course at UConn being taught By Dr. Sarah Hird. 
+
