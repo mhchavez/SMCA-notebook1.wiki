@@ -3,4 +3,4 @@
 ## NOTEBOOK 1
 * [Cluster Navigation and Secure copy](https://github.com/mhchavez/SMCA-notebook1/blob/master/_posts/2019-09-21-Starting-up.md)
 * [MOTHUR SOP 1: organizing the data](https://github.com/mhchavez/SMCA-notebook1/blob/master/_posts/2019-09-22-metadata.md)
-* [MOTHUR SOP 2: QC snd trimming](https://github.com/mhchavez/SMCA-notebook1/blob/master/_posts/2019-09-23-Working-in-Mothur.md)
+* [MOTHUR SOP 2: trimming](https://github.com/mhchavez/SMCA-notebook1/blob/master/_posts/2019-09-23-Working-in-Mothur.md)
