@@ -2,5 +2,7 @@
 
 This is my BIOINFORMATIC NOTEBOOK project for MCB5896-012 Course at UConn being taught By Dr. Sarah Hird. 
 
+![](https://github.com/mhchavez/SMCA-notebook1/IMAGES/wordle.png)
+
 
 
