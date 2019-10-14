@@ -5,3 +5,4 @@
 * [MOTHUR SOP 1: organizing the data](https://github.com/mhchavez/SMCA-notebook1/blob/master/_posts/2019-09-22-metadata.md)
 * [MOTHUR SOP 2: trimming](https://github.com/mhchavez/SMCA-notebook1/blob/master/_posts/2019-09-23-Working-in-Mothur.md)
 * [MOTHUR SOP 3: working with cleaner data](https://github.com/mhchavez/SMCA-notebook1/blob/master/_posts/2019-09-27-Mothur3.md)
+* [MOTHUR SOP 4: Mock Community and OTUS picking]((https://github.com/mhchavez/SMCA-notebook1/blob/master/_posts/2019-10-02.md)
