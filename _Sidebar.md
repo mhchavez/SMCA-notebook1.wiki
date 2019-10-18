@@ -7,3 +7,5 @@
 * [MOTHUR SOP 3: working with cleaner data](https://github.com/mhchavez/SMCA-notebook1/blob/master/_posts/2019-09-27-Mothur3.md)
 * [MOTHUR SOP 4: Mock Community and OTUS picking](https://github.com/mhchavez/SMCA-notebook1/blob/master/_posts/10-02-2019-mothur4.md)
 * [MOTHUR SOP 5: Data Analysis](https://github.com/mhchavez/SMCA-notebook1/blob/master/_posts/10-04-2019-mothur5.md)
+* [Working with R](https://github.com/mhchavez/SMCA-notebook1/blob/master/)
+* [Something Wrong](https://github.com/mhchavez/SMCA-notebook1/blob/master/_posts/10-15-2019-Notwork.md)
