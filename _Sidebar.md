@@ -1,6 +1,6 @@
 ## WIKI
 * [HOME](https://github.com/mhchavez/SMCA-notebook1/wiki)
-## NOTEBOOK 1
+## MOTHUR AND R NOTEBOOK
 * [Cluster Navigation and Secure copy](https://github.com/mhchavez/SMCA-notebook1/blob/master/_posts/2019-09-21-Starting-up.md)
 * [MOTHUR SOP 1: organizing the data](https://github.com/mhchavez/SMCA-notebook1/blob/master/_posts/2019-09-22-metadata.md)
 * [MOTHUR SOP 2: trimming](https://github.com/mhchavez/SMCA-notebook1/blob/master/_posts/2019-09-23-Working-in-Mothur.md)
@@ -9,3 +9,7 @@
 * [MOTHUR SOP 5: Data Analysis](https://github.com/mhchavez/SMCA-notebook1/blob/master/_posts/10-04-2019-mothur5.md)
 * [Working with R](https://github.com/mhchavez/SMCA-notebook1/blob/master/_posts/2019-10-12-R.md)
 * [Something Wrong](https://github.com/mhchavez/SMCA-notebook1/blob/master/_posts/10-15-2019-Notwork.md)
+
+## METAGENOMIC NOTEBOOK
+
+
