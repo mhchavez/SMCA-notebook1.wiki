@@ -12,6 +12,7 @@
 
 ## METAGENOMIC NOTEBOOK
 * [Introduction](https://github.com/mhchavez/SMCA-notebook1/wiki/Metagenomic-NOTEBOOK)
+* [Quality Assesment](SMCA-notebook1/_post2/2019-10-25-Fastqc.md)
 
 
 
