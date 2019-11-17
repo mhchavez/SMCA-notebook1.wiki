@@ -15,7 +15,7 @@
 * [Quality Assesment](https://github.com/mhchavez/SMCA-notebook1/blob/master/_post2/2019-10-25-Fastqc.md)
 * [Phylosift](https://github.com/mhchavez/SMCA-notebook1/blob/master/_post2/2019-11-01-Phylosift.md)
 * [Humann2](https://github.com/mhchavez/SMCA-notebook1/blob/master/_post2/2019-11-01-Humann2.md)
-* [Ray](https://github.com/mhchavez/SMCA-notebook1/blob/master/_post2/2019-11-08-ray.md)
+* [Ray](https://github.com/mhchavez/SMCA-notebook1/blob/master/_post2/2019-11-08-Ray.md)
 * [MG-Rast](https://github.com/mhchavez/SMCA-notebook1/blob/master/_post2/2019-11-15-MGRAST.md)
 
 
