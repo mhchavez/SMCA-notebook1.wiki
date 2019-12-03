@@ -18,5 +18,6 @@
 * [Ray](https://github.com/mhchavez/SMCA-notebook1/blob/master/_post2/2019-11-08-Ray.md)
 * [MG-Rast](https://github.com/mhchavez/SMCA-notebook1/blob/master/_post2/2019-11-15-MGRAST.md)
 
-
+## OYSTER PROJECT NOTEBOOK
+* [Mothur pipeline](https://github.com/mhchavez/SMCA-notebook1/wiki/Metagenomic-NOTEBOOK)
 
