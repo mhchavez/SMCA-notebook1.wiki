@@ -19,5 +19,5 @@
 * [MG-Rast](https://github.com/mhchavez/SMCA-notebook1/blob/master/_post2/2019-11-15-MGRAST.md)
 
 ## OYSTER PROJECT NOTEBOOK
-* [Mothur initial pipeline](https://github.com/mhchavez/SMCA-notebook1/blob/master/_post3/Oyster_preparation.md
+* [Mothur initial pipeline](https://github.com/mhchavez/SMCA-notebook1/blob/master/_post3/Oyster_preparation.md)
 
