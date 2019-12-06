@@ -20,4 +20,6 @@
 
 ## OYSTER PROJECT NOTEBOOK
 * [Mothur initial pipeline](https://github.com/mhchavez/SMCA-notebook1/blob/master/_post3/Oyster_preparation.md)
+* [Mothur RDP](https://github.com/mhchavez/SMCA-notebook1/blob/master/_post3/RDP.md)
+* [Mothur PDS](https://github.com/mhchavez/SMCA-notebook1/blob/master/_post3/PDS.md)
 
